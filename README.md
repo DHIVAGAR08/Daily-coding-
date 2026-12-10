@@ -1,13 +1,12 @@
 Daily C++ Coding Projects
 
-Welcome to my Daily Coding Projects repository! I am practicing C++ programming by building small, practical console-based applications and improving my problem-solving skills.
+Welcome to my Daily Coding Projects repository! I am improving my C++ programming skills by developing practical mini-projects every day.
 
 Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
 - Standard Template Library (STL)
-- Vectors and Iterators
 
 Projects
 
@@ -91,12 +90,43 @@ Features:
 
 Concepts: OOP, Encapsulation, STL Vector, Iterators
 
+Day 08 - Hospital Management System
+
+Features:
+
+- Add Patient
+- View Patients
+- Search Patient
+
+Concepts: OOP, Classes, Constructors, STL Vector
+
+Day 09 - Hotel Management System
+
+Features:
+
+- View Rooms
+- Book Room
+- Checkout
+
+Concepts: OOP, Classes, Constructors, STL Vector
+
+Day 10 - Online Shopping Management System
+
+Features:
+
+- View Products
+- Buy Products
+- Check Stock
+- Calculate Total Bill
+
+Concepts: OOP, Classes, Constructors, STL Vector
+
 Learning Goals
 
 - Improve C++ programming skills
-- Practice Object-Oriented Programming
+- Practise Object-Oriented Programming
 - Develop logical thinking
-- Build practical mini-projects
+- Build practical projects
 - Maintain consistent coding practice
 
 Author
