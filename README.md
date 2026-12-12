@@ -1,14 +1,18 @@
-Daily C++ Coding Projects
+Daily C++ Coding Projects 🚀
 
-Welcome to my Daily Coding Projects repository! I am improving my C++ programming skills by developing practical mini-projects every day.
+Welcome to my Daily C++ Coding Projects repository!
+
+I am improving my programming skills by developing practical mini-projects every day using C++. This repository showcases my coding practice, problem-solving skills, and learning journey.
 
 Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
 - Standard Template Library (STL)
+- Data Structures
+- Problem Solving
 
-Projects
+Daily Projects
 
 Day 01 - Student Management System
 
@@ -121,16 +125,46 @@ Features:
 
 Concepts: OOP, Classes, Constructors, STL Vector
 
+Day 11 - To-Do List Management System
+
+Features:
+
+- Add Task
+- View Tasks
+- Mark Task as Completed
+- Delete Task
+
+Concepts: OOP, Classes, Constructors, STL Vector, Iterators
+
+Day 12 - Contact Management System
+
+Features:
+
+- Add Contact
+- View Contacts
+- Search Contact
+- Update Contact
+- Delete Contact
+
+Concepts: OOP, Classes, Constructors, STL Vector, Iterators
+
 Learning Goals
 
 - Improve C++ programming skills
 - Practise Object-Oriented Programming
 - Develop logical thinking
-- Build practical projects
-- Maintain consistent coding practice
+- Improve problem-solving abilities
+- Build practical coding projects
+- Maintain consistent daily coding practice
 
 Author
 
 Dhivagar G
 
-This repository is updated regularly with new C++ coding projects.
+GitHub: https://github.com/DHIVAGAR08
+
+---
+
+⭐ Thank you for visiting my repository!
+
+I will continue adding new C++ projects and improving my programming skills every day.
