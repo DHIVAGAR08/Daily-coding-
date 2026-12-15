@@ -148,6 +148,27 @@ Features:
 
 Concepts: OOP, Classes, Constructors, STL Vector, Iterators
 
+Day 13 - Vehicle Parking Management System
+
+Features:
+
+- View Parking Slots
+- Park Vehicle
+- Remove Vehicle
+- Check Slot Availability
+
+Concepts: OOP, Classes, Constructors, STL Vector
+
+Day 14 - Student Attendance Management System
+
+Features:
+
+- Add Student
+- Mark Attendance
+- View Attendance
+
+Concepts: OOP, Classes, Constructors, STL Vector, Conditional Statements
+
 Learning Goals
 
 - Improve C++ programming skills
