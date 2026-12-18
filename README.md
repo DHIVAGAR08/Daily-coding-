@@ -180,6 +180,18 @@ Features:
 
 Concepts: OOP, Classes, Constructors, STL Vector, Iterators
 
+Day 16 - Electricity Bill Management System
+
+Features:
+
+- Add Customer
+- View Customers
+- Search Customer
+- Calculate Electricity Bill
+- View Total Collection
+
+Concepts: OOP, Classes, Constructors, STL Vector, Functions, Conditional Statements
+
 Learning Goals
 
 - Improve C++ programming skills
