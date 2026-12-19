@@ -1,10 +1,10 @@
 Daily C++ Coding Projects 🚀
 
-Welcome to my Daily C++ Coding Projects repository!
+Welcome to my Daily C++ Coding Repository!
 
-I am improving my programming skills by developing practical mini-projects every day using C++. This repository showcases my coding practice, problem-solving skills, and learning journey.
+This repository contains my daily C++ programming projects. My goal is to improve my programming skills, problem-solving abilities, and Object-Oriented Programming concepts through practical projects.
 
-Technologies Used
+🛠️ Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
@@ -12,22 +12,26 @@ Technologies Used
 - Data Structures
 - Problem Solving
 
-Daily Projects
+---
 
-Day 01 - Student Management System
+📅 Day 01 - Student Management System
 
-Features:
+Features
 
 - Add Student
 - View Students
 - Search Student
 - Calculate Grades
 
-Concepts: Classes, Objects, Vectors, Conditional Statements
+Concepts Used: Classes, Objects, Vectors, Conditional Statements.
 
-Day 02 - Library Management System
+File: "StudentManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 02 - Library Management System
+
+Features
 
 - Add Books
 - View Books
@@ -35,33 +39,45 @@ Features:
 - Issue Books
 - Return Books
 
-Concepts: OOP, Classes, Vectors, Functions
+Concepts Used: OOP, Classes, Vectors, Functions.
 
-Day 03 - Banking Management System
+File: "LibraryManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 03 - Banking Management System
+
+Features
 
 - Create Account
 - Deposit Money
 - Withdraw Money
 - Check Balance
 
-Concepts: Encapsulation, Classes, Objects, Functions
+Concepts Used: Encapsulation, Classes, Objects, Functions.
 
-Day 04 - Expense Tracker
+File: "BankingManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 04 - Expense Tracker
+
+Features
 
 - Add Expense
 - View Expenses
 - Search Expense
 - Calculate Total Expenses
 
-Concepts: Vectors, Loops, Functions, Data Handling
+Concepts Used: Vectors, Loops, Functions, Data Handling.
 
-Day 05 - Inventory Management System
+File: "ExpenseTracker.cpp"
 
-Features:
+---
+
+📅 Day 05 - Inventory Management System
+
+Features
 
 - Add Products
 - View Products
@@ -69,22 +85,30 @@ Features:
 - Update Stock
 - Calculate Inventory Value
 
-Concepts: OOP, Vectors, Classes, Functions
+Concepts Used: OOP, Vectors, Classes, Functions.
 
-Day 06 - Quiz Management System
+File: "InventoryManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 06 - Quiz Management System
+
+Features
 
 - Multiple-Choice Questions
 - Validate Answers
 - Calculate Score
 - Display Results
 
-Concepts: Conditional Statements, Loops, Vectors, Functions
+Concepts Used: Conditional Statements, Loops, Vectors, Functions.
 
-Day 07 - Employee Management System
+File: "QuizManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 07 - Employee Management System
+
+Features
 
 - Add Employee
 - View Employees
@@ -92,53 +116,73 @@ Features:
 - Update Salary
 - Delete Employee
 
-Concepts: OOP, Encapsulation, STL Vector, Iterators
+Concepts Used: OOP, Encapsulation, STL Vector, Iterators.
 
-Day 08 - Hospital Management System
+File: "EmployeeManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 08 - Hospital Management System
+
+Features
 
 - Add Patient
 - View Patients
 - Search Patient
 
-Concepts: OOP, Classes, Constructors, STL Vector
+Concepts Used: OOP, Classes, Constructors, STL Vector.
 
-Day 09 - Hotel Management System
+File: "HospitalManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 09 - Hotel Management System
+
+Features
 
 - View Rooms
 - Book Room
 - Checkout
 
-Concepts: OOP, Classes, Constructors, STL Vector
+Concepts Used: OOP, Classes, Constructors, STL Vector.
 
-Day 10 - Online Shopping Management System
+File: "HotelManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 10 - Online Shopping Management System
+
+Features
 
 - View Products
 - Buy Products
 - Check Stock
 - Calculate Total Bill
 
-Concepts: OOP, Classes, Constructors, STL Vector
+Concepts Used: OOP, Classes, Constructors, STL Vector.
 
-Day 11 - To-Do List Management System
+File: "OnlineShoppingSystem.cpp"
 
-Features:
+---
+
+📅 Day 11 - To-Do List Management System
+
+Features
 
 - Add Task
 - View Tasks
 - Mark Task as Completed
 - Delete Task
 
-Concepts: OOP, Classes, Constructors, STL Vector, Iterators
+Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
 
-Day 12 - Contact Management System
+File: "ToDoListManagement.cpp"
 
-Features:
+---
+
+📅 Day 12 - Contact Management System
+
+Features
 
 - Add Contact
 - View Contacts
@@ -146,43 +190,59 @@ Features:
 - Update Contact
 - Delete Contact
 
-Concepts: OOP, Classes, Constructors, STL Vector, Iterators
+Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
 
-Day 13 - Vehicle Parking Management System
+File: "ContactManagementSystem.cpp"
 
-Features:
+---
+
+📅 Day 13 - Vehicle Parking Management System
+
+Features
 
 - View Parking Slots
 - Park Vehicle
 - Remove Vehicle
 - Check Slot Availability
 
-Concepts: OOP, Classes, Constructors, STL Vector
+Concepts Used: OOP, Classes, Constructors, STL Vector.
 
-Day 14 - Student Attendance Management System
+File: "VehicleParkingManagement.cpp"
 
-Features:
+---
+
+📅 Day 14 - Student Attendance Management System
+
+Features
 
 - Add Student
 - Mark Attendance
 - View Attendance
 
-Concepts: OOP, Classes, Constructors, STL Vector, Conditional Statements
+Concepts Used: OOP, Classes, Constructors, STL Vector, Conditional Statements.
 
-Day 15 - Hospital Appointment Booking System
+File: "StudentAttendanceSystem.cpp"
 
-Features:
+---
+
+📅 Day 15 - Hospital Appointment Booking System
+
+Features
 
 - Book Appointment
 - View Appointments
 - Search Appointment
 - Cancel Appointment
 
-Concepts: OOP, Classes, Constructors, STL Vector, Iterators
+Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
 
-Day 16 - Electricity Bill Management System
+File: "HospitalAppointmentSystem.cpp"
 
-Features:
+---
+
+📅 Day 16 - Electricity Bill Management System
+
+Features
 
 - Add Customer
 - View Customers
@@ -190,25 +250,60 @@ Features:
 - Calculate Electricity Bill
 - View Total Collection
 
-Concepts: OOP, Classes, Constructors, STL Vector, Functions, Conditional Statements
+Concepts Used: OOP, Classes, Constructors, STL Vector, Functions, Conditional Statements.
 
-Learning Goals
+File: "ElectricityBillManagement.cpp"
 
-- Improve C++ programming skills
-- Practise Object-Oriented Programming
-- Develop logical thinking
-- Improve problem-solving abilities
-- Build practical coding projects
-- Maintain consistent daily coding practice
+---
 
-Author
+📅 Day 17 - Movie Ticket Booking System
+
+Features
+
+- View Movies
+- Book Tickets
+- Check Available Seats
+- Cancel Booking
+- Calculate Total Bill
+
+Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+
+File: "MovieTicketBookingSystem.cpp"
+
+---
+
+🎯 Learning Goals
+
+- Improve C++ Programming Skills
+- Master Object-Oriented Programming
+- Learn Data Structures and Algorithms
+- Improve Logical Thinking
+- Develop Real-World Mini Projects
+- Maintain Daily GitHub Coding Consistency
+
+▶️ How to Run
+
+Compile any project using a C++ compiler.
+
+g++ MovieTicketBookingSystem.cpp -o MovieTicketBookingSystem
+
+Run the executable on Linux or macOS:
+
+./MovieTicketBookingSystem
+
+📌 Project Note
+
+These projects are console-based educational applications. Data is stored in memory unless otherwise specified.
+
+👨‍💻 Author
 
 Dhivagar G
 
-GitHub: https://github.com/DHIVAGAR08
+- B.Tech Information Technology
+- GitHub: "DHIVAGAR08" (https://github.com/DHIVAGAR08)
 
 ---
 
 ⭐ Thank you for visiting my repository!
 
-I will continue adding new C++ projects and improving my programming skills every day.
+🚀 Keep Learning | Keep Coding | Keep Growing
