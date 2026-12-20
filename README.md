@@ -2,7 +2,7 @@ Daily C++ Coding Projects 🚀
 
 Welcome to my Daily C++ Coding Repository!
 
-This repository contains my daily C++ programming projects. My goal is to improve my programming skills, problem-solving abilities, and Object-Oriented Programming concepts through practical projects.
+This repository showcases my daily C++ mini-projects. My goal is to improve programming skills, problem-solving abilities, and Object-Oriented Programming concepts through practical projects.
 
 🛠️ Technologies Used
 
@@ -272,6 +272,22 @@ File: "MovieTicketBookingSystem.cpp"
 
 ---
 
+📅 Day 18 - Food Ordering Management System
+
+Features
+
+- View Food Menu
+- Order Food
+- Calculate Total Bill
+- View Order Summary
+- Clear Order
+
+Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+
+File: "FoodOrderingSystem.cpp"
+
+---
+
 🎯 Learning Goals
 
 - Improve C++ Programming Skills
@@ -283,13 +299,13 @@ File: "MovieTicketBookingSystem.cpp"
 
 ▶️ How to Run
 
-Compile any project using a C++ compiler.
+Compile the project using a C++ compiler:
 
-g++ MovieTicketBookingSystem.cpp -o MovieTicketBookingSystem
+g++ FoodOrderingSystem.cpp -o FoodOrderingSystem
 
 Run the executable on Linux or macOS:
 
-./MovieTicketBookingSystem
+./FoodOrderingSystem
 
 📌 Project Note
 
