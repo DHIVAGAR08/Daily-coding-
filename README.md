@@ -288,6 +288,25 @@ File: "FoodOrderingSystem.cpp"
 
 ---
 
+📅 Day 19 - ATM Simulation System
+
+Features
+
+- Check Balance
+- Deposit Money
+- Withdraw Money
+- Transfer Money (Simulation)
+- Transaction History
+- PIN Verification
+
+Concepts Used: OOP, Classes, Objects, Encapsulation, STL Vector, Functions, Conditional Statements.
+
+File: "ATMSimulationSystem.cpp"
+
+Demo PIN: 1234
+
+---
+
 🎯 Learning Goals
 
 - Improve C++ Programming Skills
@@ -299,13 +318,19 @@ File: "FoodOrderingSystem.cpp"
 
 ▶️ How to Run
 
-Compile the project using a C++ compiler:
+Compile any project using a C++ compiler.
 
-g++ FoodOrderingSystem.cpp -o FoodOrderingSystem
+Example:
+
+g++ ATMSimulationSystem.cpp -o ATMSimulationSystem
 
 Run the executable on Linux or macOS:
 
-./FoodOrderingSystem
+./ATMSimulationSystem
+
+On Windows:
+
+ATMSimulationSystem.exe
 
 📌 Project Note
 
