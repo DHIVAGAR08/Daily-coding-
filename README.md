@@ -307,6 +307,22 @@ Demo PIN: 1234
 
 ---
 
+📅 Day 20 - Railway Reservation System
+
+Features
+
+- View Trains
+- Book Tickets
+- Check Seat Availability
+- Cancel Tickets
+- Calculate Ticket Fare
+
+Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+
+File: "RailwayReservationSystem.cpp"
+
+---
+
 🎯 Learning Goals
 
 - Improve C++ Programming Skills
@@ -322,19 +338,26 @@ Compile any project using a C++ compiler.
 
 Example:
 
-g++ ATMSimulationSystem.cpp -o ATMSimulationSystem
+g++ RailwayReservationSystem.cpp -o RailwayReservationSystem
 
-Run the executable on Linux or macOS:
+Run on Linux or macOS:
 
-./ATMSimulationSystem
+./RailwayReservationSystem
 
-On Windows:
+Run on Windows:
 
-ATMSimulationSystem.exe
+RailwayReservationSystem.exe
 
 📌 Project Note
 
 These projects are console-based educational applications. Data is stored in memory unless otherwise specified.
+
+📊 Progress
+
+- Total Days: 20
+- Total Projects: 20
+- Programming Language: C++
+- Status: Ongoing
 
 👨‍💻 Author
 
