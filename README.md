@@ -323,6 +323,22 @@ File: "RailwayReservationSystem.cpp"
 
 ---
 
+📅 Day 21 - Quiz Competition System
+
+Features
+
+- Add Quiz Questions
+- Display Questions
+- Play Quiz
+- Calculate Score
+- Display Final Result
+
+Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Arrays, Loops, Functions, Conditional Statements.
+
+File: "QuizCompetitionSystem.cpp"
+
+---
+
 🎯 Learning Goals
 
 - Improve C++ Programming Skills
@@ -338,15 +354,15 @@ Compile any project using a C++ compiler.
 
 Example:
 
-g++ RailwayReservationSystem.cpp -o RailwayReservationSystem
+g++ QuizCompetitionSystem.cpp -o QuizCompetitionSystem
 
 Run on Linux or macOS:
 
-./RailwayReservationSystem
+./QuizCompetitionSystem
 
 Run on Windows:
 
-RailwayReservationSystem.exe
+.\QuizCompetitionSystem.exe
 
 📌 Project Note
 
@@ -354,8 +370,8 @@ These projects are console-based educational applications. Data is stored in mem
 
 📊 Progress
 
-- Total Days: 20
-- Total Projects: 20
+- Total Days: 21
+- Total Projects: 21
 - Programming Language: C++
 - Status: Ongoing
 
