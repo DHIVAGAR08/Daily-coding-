@@ -1,8 +1,17 @@
 Daily C++ Coding Projects 🚀
 
-Welcome to my Daily C++ Coding Repository!
+Welcome to my Daily C++ Coding Challenge!
 
-This repository showcases my daily C++ mini-projects. My goal is to improve programming skills, problem-solving abilities, and Object-Oriented Programming concepts through practical projects.
+This repository contains 22 console-based C++ projects developed to improve my programming skills, problem-solving abilities, and knowledge of Object-Oriented Programming (OOP).
+
+🎯 Learning Objectives
+
+- Improve C++ programming skills.
+- Master Object-Oriented Programming.
+- Understand real-world application development.
+- Improve logical thinking and problem-solving.
+- Learn STL and data structures.
+- Maintain a consistent daily coding habit.
 
 🛠️ Technologies Used
 
@@ -10,370 +19,324 @@ This repository showcases my daily C++ mini-projects. My goal is to improve prog
 - Object-Oriented Programming (OOP)
 - Standard Template Library (STL)
 - Data Structures
-- Problem Solving
+- Git and GitHub
 
 ---
 
-📅 Day 01 - Student Management System
+📅 Daily Coding Projects
 
-Features
+Day 01 – Student Management System
 
-- Add Student
-- View Students
-- Search Student
-- Calculate Grades
+Features:
 
-Concepts Used: Classes, Objects, Vectors, Conditional Statements.
+- Add student
+- View students
+- Search student
+- Manage grades
 
 File: "StudentManagementSystem.cpp"
 
----
+Day 02 – Library Management System
 
-📅 Day 02 - Library Management System
+Features:
 
-Features
-
-- Add Books
-- View Books
-- Search Books
-- Issue Books
-- Return Books
-
-Concepts Used: OOP, Classes, Vectors, Functions.
+- Add books
+- View books
+- Search books
+- Issue and return books
 
 File: "LibraryManagementSystem.cpp"
 
----
+Day 03 – Banking Management System
 
-📅 Day 03 - Banking Management System
+Features:
 
-Features
-
-- Create Account
-- Deposit Money
-- Withdraw Money
-- Check Balance
-
-Concepts Used: Encapsulation, Classes, Objects, Functions.
+- Create bank account
+- Deposit money
+- Withdraw money
+- Check balance
 
 File: "BankingManagementSystem.cpp"
 
----
+Day 04 – Expense Tracker
 
-📅 Day 04 - Expense Tracker
+Features:
 
-Features
-
-- Add Expense
-- View Expenses
-- Search Expense
-- Calculate Total Expenses
-
-Concepts Used: Vectors, Loops, Functions, Data Handling.
+- Add expenses
+- View expenses
+- Search expenses
+- Calculate total expenses
 
 File: "ExpenseTracker.cpp"
 
----
+Day 05 – Inventory Management System
 
-📅 Day 05 - Inventory Management System
+Features:
 
-Features
-
-- Add Products
-- View Products
-- Search Products
-- Update Stock
-- Calculate Inventory Value
-
-Concepts Used: OOP, Vectors, Classes, Functions.
+- Add products
+- View products
+- Search products
+- Update stock
+- Calculate inventory value
 
 File: "InventoryManagementSystem.cpp"
 
----
+Day 06 – Quiz Management System
 
-📅 Day 06 - Quiz Management System
+Features:
 
-Features
-
-- Multiple-Choice Questions
-- Validate Answers
-- Calculate Score
-- Display Results
-
-Concepts Used: Conditional Statements, Loops, Vectors, Functions.
+- Multiple-choice questions
+- Answer validation
+- Score calculation
+- Display results
 
 File: "QuizManagementSystem.cpp"
 
----
+Day 07 – Employee Management System
 
-📅 Day 07 - Employee Management System
+Features:
 
-Features
-
-- Add Employee
-- View Employees
-- Search Employee
-- Update Salary
-- Delete Employee
-
-Concepts Used: OOP, Encapsulation, STL Vector, Iterators.
+- Add employees
+- View employees
+- Search employees
+- Update salary
+- Delete employees
 
 File: "EmployeeManagementSystem.cpp"
 
----
+Day 08 – Hospital Management System
 
-📅 Day 08 - Hospital Management System
+Features:
 
-Features
-
-- Add Patient
-- View Patients
-- Search Patient
-
-Concepts Used: OOP, Classes, Constructors, STL Vector.
+- Add patient details
+- View patients
+- Search patients
 
 File: "HospitalManagementSystem.cpp"
 
----
+Day 09 – Hotel Management System
 
-📅 Day 09 - Hotel Management System
+Features:
 
-Features
-
-- View Rooms
-- Book Room
-- Checkout
-
-Concepts Used: OOP, Classes, Constructors, STL Vector.
+- View available rooms
+- Book rooms
+- Room checkout
 
 File: "HotelManagementSystem.cpp"
 
----
+Day 10 – Online Shopping Management System
 
-📅 Day 10 - Online Shopping Management System
+Features:
 
-Features
-
-- View Products
-- Buy Products
-- Check Stock
-- Calculate Total Bill
-
-Concepts Used: OOP, Classes, Constructors, STL Vector.
+- View products
+- Purchase products
+- Manage stock
+- Calculate total bill
 
 File: "OnlineShoppingSystem.cpp"
 
----
+Day 11 – To-Do List Management System
 
-📅 Day 11 - To-Do List Management System
+Features:
 
-Features
-
-- Add Task
-- View Tasks
-- Mark Task as Completed
-- Delete Task
-
-Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
+- Add tasks
+- View tasks
+- Mark tasks as completed
+- Delete tasks
 
 File: "ToDoListManagement.cpp"
 
----
+Day 12 – Contact Management System
 
-📅 Day 12 - Contact Management System
+Features:
 
-Features
-
-- Add Contact
-- View Contacts
-- Search Contact
-- Update Contact
-- Delete Contact
-
-Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
+- Add contacts
+- View contacts
+- Search contacts
+- Update contacts
+- Delete contacts
 
 File: "ContactManagementSystem.cpp"
 
----
+Day 13 – Vehicle Parking Management System
 
-📅 Day 13 - Vehicle Parking Management System
+Features:
 
-Features
-
-- View Parking Slots
-- Park Vehicle
-- Remove Vehicle
-- Check Slot Availability
-
-Concepts Used: OOP, Classes, Constructors, STL Vector.
+- View parking slots
+- Park vehicles
+- Remove vehicles
+- Check slot availability
 
 File: "VehicleParkingManagement.cpp"
 
----
+Day 14 – Student Attendance Management System
 
-📅 Day 14 - Student Attendance Management System
+Features:
 
-Features
-
-- Add Student
-- Mark Attendance
-- View Attendance
-
-Concepts Used: OOP, Classes, Constructors, STL Vector, Conditional Statements.
+- Add students
+- Mark attendance
+- View attendance records
 
 File: "StudentAttendanceSystem.cpp"
 
----
+Day 15 – Hospital Appointment Booking System
 
-📅 Day 15 - Hospital Appointment Booking System
+Features:
 
-Features
-
-- Book Appointment
-- View Appointments
-- Search Appointment
-- Cancel Appointment
-
-Concepts Used: OOP, Classes, Constructors, STL Vector, Iterators.
+- Book appointments
+- View appointments
+- Search appointments
+- Cancel appointments
 
 File: "HospitalAppointmentSystem.cpp"
 
----
+Day 16 – Electricity Bill Management System
 
-📅 Day 16 - Electricity Bill Management System
+Features:
 
-Features
-
-- Add Customer
-- View Customers
-- Search Customer
-- Calculate Electricity Bill
-- View Total Collection
-
-Concepts Used: OOP, Classes, Constructors, STL Vector, Functions, Conditional Statements.
+- Add customer details
+- View customers
+- Search customers
+- Calculate electricity bills
+- Calculate total collection
 
 File: "ElectricityBillManagement.cpp"
 
----
+Day 17 – Movie Ticket Booking System
 
-📅 Day 17 - Movie Ticket Booking System
+Features:
 
-Features
-
-- View Movies
-- Book Tickets
-- Check Available Seats
-- Cancel Booking
-- Calculate Total Bill
-
-Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+- View movies
+- Book tickets
+- Select seats
+- Cancel bookings
+- Generate bill
 
 File: "MovieTicketBookingSystem.cpp"
 
----
+Day 18 – Food Ordering Management System
 
-📅 Day 18 - Food Ordering Management System
+Features:
 
-Features
-
-- View Food Menu
-- Order Food
-- Calculate Total Bill
-- View Order Summary
-- Clear Order
-
-Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+- Display food menu
+- Order food
+- Calculate bill
+- View order summary
+- Clear order
 
 File: "FoodOrderingSystem.cpp"
 
----
+Day 19 – ATM Simulation System
 
-📅 Day 19 - ATM Simulation System
+Features:
 
-Features
-
-- Check Balance
-- Deposit Money
-- Withdraw Money
-- Transfer Money (Simulation)
-- Transaction History
-- PIN Verification
-
-Concepts Used: OOP, Classes, Objects, Encapsulation, STL Vector, Functions, Conditional Statements.
+- PIN verification
+- Check balance
+- Deposit money
+- Withdraw money
+- Simulated money transfer
+- Transaction history
 
 File: "ATMSimulationSystem.cpp"
 
-Demo PIN: 1234
+Day 20 – Railway Reservation System
 
----
+Features:
 
-📅 Day 20 - Railway Reservation System
-
-Features
-
-- View Trains
-- Book Tickets
-- Check Seat Availability
-- Cancel Tickets
-- Calculate Ticket Fare
-
-Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Functions, Conditional Statements.
+- View trains
+- Book seats
+- Cancel reservations
+- Calculate ticket fare
 
 File: "RailwayReservationSystem.cpp"
 
----
+Day 21 – Quiz Competition System
 
-📅 Day 21 - Quiz Competition System
+Features:
 
-Features
-
-- Add Quiz Questions
-- Display Questions
-- Play Quiz
-- Calculate Score
-- Display Final Result
-
-Concepts Used: OOP, Classes, Objects, Constructors, STL Vector, Arrays, Loops, Functions, Conditional Statements.
+- Add questions
+- View questions
+- Participate in quiz
+- Calculate scores
 
 File: "QuizCompetitionSystem.cpp"
 
+Day 22 – School Fee Management System
+
+Features:
+
+- Add student details
+- View students
+- Search students
+- Record fee payments
+- Check pending fees
+- Calculate total fee collection
+
+File: "SchoolFeeManagementSystem.cpp"
+
 ---
 
-🎯 Learning Goals
+📚 Concepts Covered
 
-- Improve C++ Programming Skills
-- Master Object-Oriented Programming
-- Learn Data Structures and Algorithms
-- Improve Logical Thinking
-- Develop Real-World Mini Projects
-- Maintain Daily GitHub Coding Consistency
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Arrays and Vectors
+- Functions
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Object-Oriented Programming
+- Input Validation
+- Menu-Driven Programming
+- STL
+- Logical Problem Solving
 
-▶️ How to Run
+▶️ How to Run the Projects
 
-Compile any project using a C++ compiler.
+Step 1: Install a C++ compiler.
+
+Step 2: Clone this repository.
+
+git clone https://github.com/DHIVAGAR08/Daily-Coding.git
+
+Step 3: Open the project folder.
+
+Step 4: Compile the required C++ file.
 
 Example:
 
-g++ QuizCompetitionSystem.cpp -o QuizCompetitionSystem
+g++ SchoolFeeManagementSystem.cpp -o SchoolFee
 
-Run on Linux or macOS:
+Step 5: Run the program.
 
-./QuizCompetitionSystem
+Windows:
 
-Run on Windows:
+.\SchoolFee.exe
 
-.\QuizCompetitionSystem.exe
+Linux / macOS:
 
-📌 Project Note
+./SchoolFee
 
-These projects are console-based educational applications. Data is stored in memory unless otherwise specified.
+📊 Coding Progress
 
-📊 Progress
+Description| Status
+Total Projects| 22
+Completed Days| 22
+Programming Language| C++
+Challenge Status| 🟢 Ongoing
 
-- Total Days: 21
-- Total Projects: 21
-- Programming Language: C++
-- Status: Ongoing
+💡 Project Note
+
+All projects are developed for educational purposes. The programs are console-based and use in-memory storage. Data is reset when the program is closed.
+
+🚀 Future Goals
+
+- Complete 100 daily coding projects.
+- Learn advanced C++.
+- Integrate databases.
+- Develop real-world applications.
+- Improve software development skills.
 
 👨‍💻 Author
 
@@ -384,6 +347,6 @@ Dhivagar G
 
 ---
 
-⭐ Thank you for visiting my repository!
+⭐ If you like this repository, consider giving it a star!
 
-🚀 Keep Learning | Keep Coding | Keep Growing
+Keep Learning. Keep Coding. 🚀
