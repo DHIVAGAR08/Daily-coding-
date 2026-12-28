@@ -2,7 +2,7 @@ Daily C++ Coding Projects 🚀
 
 Welcome to my Daily C++ Coding Challenge!
 
-This repository contains 22 console-based C++ projects developed to improve my programming skills, problem-solving abilities, and knowledge of Object-Oriented Programming (OOP).
+This repository contains 23 console-based C++ projects developed to improve my programming skills, problem-solving abilities, and knowledge of Object-Oriented Programming (OOP).
 
 🎯 Learning Objectives
 
@@ -274,6 +274,21 @@ Features:
 
 File: "SchoolFeeManagementSystem.cpp"
 
+Day 23 – Restaurant Management System
+
+Features:
+
+- Add food items
+- View food menu
+- Place orders
+- Calculate total bill
+- Generate bill
+- Clear order
+
+File: "RestaurantManagementSystem.cpp"
+
+Concepts: OOP, Classes, Vectors, Functions, Encapsulation
+
 ---
 
 📚 Concepts Covered
@@ -306,23 +321,24 @@ Step 4: Compile the required C++ file.
 
 Example:
 
-g++ SchoolFeeManagementSystem.cpp -o SchoolFee
+g++ RestaurantManagementSystem.cpp -o Restaurant
 
 Step 5: Run the program.
 
 Windows:
 
-.\SchoolFee.exe
+.\Restaurant.exe
 
 Linux / macOS:
 
-./SchoolFee
+./Restaurant
 
 📊 Coding Progress
 
 Description| Status
-Total Projects| 22
-Completed Days| 22
+Total Projects| 23
+Completed Days| 23
+Target Days| 100
 Programming Language| C++
 Challenge Status| 🟢 Ongoing
 
